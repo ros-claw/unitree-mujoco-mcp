@@ -1,0 +1,41 @@
+{
+  "robot_id": "unitree-mujoco-mcp",
+  "robot_name": "Unitree MuJoCo MCP Server",
+  "version": "0.1.0",
+  "description": "MuJoCo simulation MCP server for Unitree robots (G1, Go2, H1, B2, A2, R1)",
+  "author": "sdk_to_mcp_v2.0",
+  "generated_date": "2026-04-15",
+  "simulator": {
+    "name": "unitree_mujoco",
+    "version": "1.0.0+",
+    "engine": "MuJoCo",
+    "engine_url": "https://mujoco.org/"
+  },
+  "hardware": {
+    "manufacturer": "Unitree",
+    "supported_models": [
+      "G1 (Humanoid, 23 DOF)",
+      "Go2 (Quadruped, 12 DOF)",
+      "Go2w (Quadruped with wheels, 12 DOF)",
+      "H1 (Humanoid, 20 DOF)",
+      "H2 (Humanoid, 20 DOF)",
+      "B2 (Quadruped, 12 DOF)",
+      "B2w (Quadruped with wheels, 12 DOF)",
+      "A2 (Quadruped, 12 DOF)",
+      "R1 (Wheeled robot)"
+    ]
+  },
+  "files": [
+    "src/unitree_mujoco_mcp_server.py",
+    "src/robot_configs.py",
+    "prompts/system.md",
+    "manifest.json",
+    "pyproject.toml",
+    "README.md"
+  ],
+  "mcp_server": {
+    "command": "python",
+    "args": ["src/unitree_mujoco_mcp_server.py"],
+    "transport": "stdio"
+  }
+}
